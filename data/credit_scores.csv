@@ -1,0 +1,9 @@
+user_id,name,credit_score,income,debt_ratio
+1,Alice Johnson,750,62000,0.28
+2,Bob Smith,620,41000,0.30
+3,Carlos Rivera,540,29000,0.55
+4,Diana Chen,710,87000,0.22
+5,Eduardo Silva,650,53000,0.48
+6,Fiona Murphy,575,34000,0.60
+7,George Kim,680,47000,0.35
+8,Hannah Lee,780,95000,0.18
